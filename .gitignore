@@ -1,0 +1,20 @@
+# Secrets
+.env
+backend/.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# App data (user ki files aur local database)
+backend/chroma_db/
+backend/uploads/
+
+# Editor/OS
+.vscode/
+.DS_Store

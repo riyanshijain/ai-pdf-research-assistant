@@ -18,3 +18,5 @@ backend/uploads/
 # Editor/OS
 .vscode/
 .DS_Store
+# Test PDFs
+*.pdf
